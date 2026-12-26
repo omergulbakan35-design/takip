@@ -1,0 +1,6 @@
+{
+  "name": "SHKM Takip",
+  "description": "SHKM Harita Mühendislik dosya takip, aşama yönetimi ve haftalık arazi planlama uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
